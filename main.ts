@@ -11,5 +11,7 @@ for (const record of records) {
   }
 }
 
-const result = [...firstById.values()].sort((a, b) => a.id - b.id);
+const result = [...firstById.values()].sort((a, b) =>
+  a.id < b.id ? -1 : a.id > b.id ? 1 : 0,
+);
 process.stdout.write(JSON.stringify(result));
