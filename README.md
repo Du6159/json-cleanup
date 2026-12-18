@@ -7,5 +7,5 @@ field, and writes the resulting JSON array to stdout.
 Run with Node.js 22 or later:
 
 ```sh
-node main.js < input.json
+node main.ts < input.json
 ```
